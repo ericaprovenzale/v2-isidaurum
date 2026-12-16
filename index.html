@@ -278,10 +278,10 @@
         .progress-fill-m { background: var(--toret-green); height: 100%; }
         .progress-fill-f { background: var(--toret-light); height: 100%; }
         
-        .audience-list { list-style: none; padding: 0; text-align: left; margin: 15px auto 0 auto; max-width: 200px; color: var(--toret-green); font-weight: 700; font-size: 1.1rem; }
+        .audience-list { list-style: none; padding: 0; text-align: left; margin: 15px auto 0 auto; max-width: 215px; color: var(--toret-green); font-weight: 700; font-size: 1.1rem; }
         .audience-list li { margin-bottom: 12px; border-bottom: 1px solid rgba(21, 71, 52, 0.1); padding-bottom: 5px; }
         .audience-list li:last-child { border-bottom: none; }
-        .audience-sub { color: var(--text-muted); font-size: 0.9rem; font-weight: 700; margin-top: 15px; margin-bottom: 5px; text-align: left; max-width: 200px; margin-left: auto; margin-right: auto; }
+        .audience-sub { color: var(--text-muted); font-size: 0.9rem; font-weight: 700; margin-top: 15px; margin-bottom: 5px; text-align: left; max-width: 215px; margin-left: auto; margin-right: auto; }
 
         /* --- SLIDER REELS --- */
         .slider-container {
@@ -459,9 +459,9 @@
                 display: inline-block; 
                 width: 100%; 
                 box-sizing: border-box;
-               page-break-after: avoid !important; 
-    break-after: avoid !important;
-}
+                page-break-after: avoid !important; 
+                break-after: avoid !important;
+            }
 
           /* Forza TikTok su pagina nuova */
             .print-er-container:nth-of-type(2) { page-break-before: always !important; break-before: page !important; }
@@ -568,8 +568,8 @@
             <div class="print-stat-box">
                 <h4><i class="fa-brands fa-instagram"></i> Instagram</h4>
                 <div class="stat-row"><span>Follower</span> <strong>119K</strong></div>
-                <div class="stat-row"><span>Copertura Tot.</span> <strong>1.12M</strong></div>
-                <div class="stat-row"><span>Views Tot.</span> <strong>2.8M</strong></div>
+                <div class="stat-row"><span data-it="Copertura (90 gg)" data-en="Reach (90d)">Copertura (90 gg)</span> <strong>2.24M</strong></div>
+                <div class="stat-row"><span data-it="Views (90 gg)" data-en="Views (90d)">Views (90 gg)</span> <strong>6.97M</strong></div>
             </div>
             <div class="print-stat-box">
                 <h4><i class="fa-brands fa-tiktok"></i> TikTok</h4>
@@ -585,25 +585,25 @@
         <div class="dash-columns">
             <div class="dash-col">
                 <h4 data-it="Follower per Genere" data-en="Followers by Gender">Follower per Genere</h4>
-                <div class="print-flex-between"><span>Maschile 635,2%</span><span>Femminile 64,8%</span></div>
+                <div class="print-flex-between"><span data-it="Maschile 35.1%" data-en="Male 35.1%">Maschile 35.1%</span><span data-it="Femminile 64.9%" data-en="Female 64.9%">Femminile 64.9%</span></div>
                 <div class="print-gender-bar">
-                    <div class="print-m-fill" style="width: 35,2%;"></div>
-                    <div class="print-f-fill" style="width: 64,8%;"></div>
+                    <div class="print-m-fill" style="width: 35.1%;"></div>
+                    <div class="print-f-fill" style="width: 64.9%;"></div>
                 </div>
             </div>
             <div class="dash-col border-lr">
                 <h4 data-it="Follower per Età" data-en="Followers by Age">Follower per Età</h4>
                 <div class="print-bar-row">
-                    <div class="print-bar-label"><span>25-34</span></div>
-                    <div class="print-bar-bg"><div class="print-bar-fill" style="width: 36%;"></div></div>
+                    <div class="print-bar-label"><span>25-34 (36.1%)</span></div>
+                    <div class="print-bar-bg"><div class="print-bar-fill" style="width: 36.1%;"></div></div>
                 </div>
                 <div class="print-bar-row">
-                    <div class="print-bar-label"><span>35-44</span></div>
-                    <div class="print-bar-bg"><div class="print-bar-fill" style="width: 19,4%;"></div></div>
+                    <div class="print-bar-label"><span>35-44 (19.7%)</span></div>
+                    <div class="print-bar-bg"><div class="print-bar-fill" style="width: 19.7%;"></div></div>
                 </div>
                 <div class="print-bar-row">
-                    <div class="print-bar-label"><span>18-24</span></div>
-                    <div class="print-bar-bg"><div class="print-bar-fill" style="width: 11,9%;"></div></div>
+                    <div class="print-bar-label"><span>45-54 (14.3%)</span></div>
+                    <div class="print-bar-bg"><div class="print-bar-fill" style="width: 14.3%;"></div></div>
                 </div>
             </div>
             <div class="dash-col">
@@ -617,8 +617,8 @@
                     <div class="print-bar-bg"><div class="print-bar-fill" style="width: 50%;"></div></div>
                 </div>
                 <div class="print-bar-row">
-                    <div class="print-bar-label"><span data-it="Italia" data-en="Italy">Italia</span></div>
-                    <div class="print-bar-bg"><div class="print-bar-fill" style="width: 95%;"></div></div>
+                    <div class="print-bar-label"><span data-it="Italia (77.1%)" data-en="Italy (77.1%)">Italia (77.1%)</span></div>
+                    <div class="print-bar-bg"><div class="print-bar-fill" style="width: 77.1%;"></div></div>
                 </div>
             </div>
         </div>
@@ -670,11 +670,11 @@
         </div>
 
         <!-- Analisi Engagement Grafica a Scala (Divisa in due container separati) -->
-<h3 class="dash-section-title"><i class="fa-solid fa-chart-pie"></i> <span data-it="Analisi Engagement Rate" data-en="Engagement Rate Analysis">Analisi Engagement Rate</span></h3>        
+        <h3 class="dash-section-title"><i class="fa-solid fa-chart-pie"></i> <span data-it="Analisi Engagement Rate" data-en="Engagement Rate Analysis">Analisi Engagement Rate</span></h3>        
         <!-- INSTAGRAM -->
-      <div class="print-er-container">
-    <div class="print-er-platform">
-        <h4><i class="fa-brands fa-instagram"></i> Instagram</h4>
+        <div class="print-er-container">
+            <div class="print-er-platform">
+                <h4><i class="fa-brands fa-instagram"></i> Instagram</h4>
                 <div class="feedback-scale">
                     <div class="scale-step">
                         <div class="step-label-top">&lt; 1%</div>
@@ -807,8 +807,8 @@
             <div id="ig-90-block" class="timeframe-block">
                 <div class="metrics-grid">
                     <div class="stat-card"><i class="fa-solid fa-users"></i><span class="stat-num">120K</span><span class="stat-label">IG Followers</span></div>
-                    <div class="stat-card"><i class="fa-solid fa-satellite-dish"></i><span class="stat-num" id="ig-reach-90">1.94M</span><span class="stat-label" data-it="Account Raggiunti" data-en="Accounts Reached">Account Raggiunti</span></div>
-                    <div class="stat-card"><i class="fa-solid fa-play"></i><span class="stat-num" id="ig-views-90">6.74M</span><span class="stat-label" data-it="Visualizzazioni Totali" data-en="Total Views">Visualizzazioni Totali</span></div>
+                    <div class="stat-card"><i class="fa-solid fa-satellite-dish"></i><span class="stat-num" id="ig-reach-90">2.24M</span><span class="stat-label" data-it="Account Raggiunti" data-en="Accounts Reached">Account Raggiunti</span></div>
+                    <div class="stat-card"><i class="fa-solid fa-play"></i><span class="stat-num" id="ig-views-90">6.97M</span><span class="stat-label" data-it="Visualizzazioni Totali" data-en="Total Views">Visualizzazioni Totali</span></div>
                     <div class="stat-card"><i class="fa-solid fa-user-plus"></i><span class="stat-num" id="ig-nonfollowers-90">50.9%</span><span class="stat-label" data-it="Non-Follower Raggiunti" data-en="Non-Follower Reach">Non-Follower Raggiunti</span></div>
                 </div>
             </div>
@@ -822,19 +822,19 @@
                 <i class="fa-solid fa-venus-mars"></i>
                 <h4 data-it="Divisione di Genere" data-en="Gender Split">Divisione di Genere</h4>
                 <div style="display: flex; justify-content: space-between; margin-top: 15px; font-weight: 800; color: var(--toret-green); font-size: 1.2rem;">
-                    <span>64.9% M</span>
-                    <span style="color: var(--toret-light);">35.1% F</span>
+                    <span>35.1% M</span>
+                    <span style="color: var(--toret-light);">64.9% F</span>
                 </div>
-                <div class="progress-bar-bg"><div class="progress-fill-m" style="width: 64.9%;"></div><div class="progress-fill-f" style="width: 35.1%;"></div></div>
+                <div class="progress-bar-bg"><div class="progress-fill-m" style="width: 35.1%;"></div><div class="progress-fill-f" style="width: 64.9%;"></div></div>
             </div>
 
             <div class="content-card">
                 <i class="fa-solid fa-cake-candles"></i>
                 <h4 data-it="Fasce d'età principali" data-en="Top Age Groups">Fasce d'età principali</h4>
                 <ul class="audience-list">
-                    <li data-it="1. 25-34 Anni" data-en="1. 25-34 Years">1. 25-34 Anni</li>
-                    <li data-it="2. 18-24 Anni" data-en="2. 18-24 Years">2. 18-24 Anni</li>
-                    <li data-it="3. 35-44 Anni" data-en="3. 35-44 Years">3. 35-44 Anni</li>
+                    <li data-it="1. 25-34 Anni (36.1%)" data-en="1. 25-34 Years (36.1%)">1. 25-34 Anni (36.1%)</li>
+                    <li data-it="2. 35-44 Anni (19.7%)" data-en="2. 35-44 Years (19.7%)">2. 35-44 Anni (19.7%)</li>
+                    <li data-it="3. 45-54 Anni (14.3%)" data-en="3. 45-54 Years (14.3%)">3. 45-54 Anni (14.3%)</li>
                 </ul>
             </div>
 
@@ -844,7 +844,7 @@
                 <p class="audience-sub" data-it="Città Principali" data-en="Top Cities">Città Principali</p>
                 <ul class="audience-list" style="margin-top: 0;"><li>📍 Torino</li><li>📍 Milano</li></ul>
                 <p class="audience-sub" style="margin-top: 15px;" data-it="Paesi Principali" data-en="Top Countries">Paesi Principali</p>
-                <ul class="audience-list" style="margin-top: 0;"><li>🇮🇹 Italia</li></ul>
+                <ul class="audience-list" style="margin-top: 0;"><li>🇮🇹 Italia (77.1%)</li></ul>
             </div>
         </div>
         
@@ -945,17 +945,17 @@
         <h2 class="section-title" data-it="Principali Collaborazioni" data-en="Main Collabs">Principali Collaborazioni</h2>
         
         <h3 class="year-title">2026</h3>
- <div class="collab-grid">
+        <div class="collab-grid">
             <div class="collab-card">
                 <h4 class="collab-brand">Virgin Active</h4>
                 <div class="collab-date" data-it="Novembre 2026" data-en="November 2026">Novembre 2026</div>
                 <a href="https://www.instagram.com/reel/Dfok9yng4vl/?gwpx=YXRoYzNwbzdmM2Zm" target="_blank" class="collab-link" data-it='Guarda il Contenuto <i class="fa-solid fa-arrow-up-right-from-square"></i>' data-en='Watch Content <i class="fa-solid fa-arrow-up-right-from-square"></i>'>Guarda il Contenuto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
             </div>
- <div class="collab-card">
+            <div class="collab-card">
                 <h4 class="collab-brand">Lavazza</h4>
                 <div class="collab-date" data-it="Novembre 2026" data-en="November 2026">Novembre 2026</div>
             </div>
-     <div class="collab-card">
+            <div class="collab-card">
                 <h4 class="collab-brand">Teatro Regio</h4>
                 <div class="collab-date" data-it="Novembre 2026" data-en="November 2026">Novembre 2026</div>
                 <a href="https://www.instagram.com/reel/DfULeQegmC0/?evlk=aW91bDh4bnIwb3Ey" target="_blank" class="collab-link" data-it='Guarda il Contenuto <i class="fa-solid fa-arrow-up-right-from-square"></i>' data-en='Watch Content <i class="fa-solid fa-arrow-up-right-from-square"></i>'>Guarda il Contenuto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
@@ -996,7 +996,7 @@
             <div class="collab-card"><h4 class="collab-brand">Armando Testa – DimmidiSì</h4><div class="collab-date" data-it="Ottobre - Novembre 2025" data-en="Oct - Nov 2025">Ottobre - Novembre 2025</div><a href="https://www.instagram.com/p/DQg8bh-gGdE/?igsh=ZjJvbDdsZzd4dzN0" target="_blank" class="collab-link" data-it='Guarda il Contenuto <i class="fa-solid fa-arrow-up-right-from-square"></i>' data-en='Watch Content <i class="fa-solid fa-arrow-up-right-from-square"></i>'>Guarda il Contenuto <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
             <div class="collab-card"><h4 class="collab-brand">Starbucks</h4><div class="collab-date" data-it="Luglio 2025" data-en="July 2025">Luglio 2025</div><a href="https://vm.tiktok.com/ZNRnv7tCY/" target="_blank" class="collab-link" data-it='Guarda il Contenuto <i class="fa-solid fa-arrow-up-right-from-square"></i>' data-en='Watch Content <i class="fa-solid fa-arrow-up-right-from-square"></i>'>Guarda il Contenuto <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
             <div class="collab-card"><h4 class="collab-brand">Braccialetti Aua</h4><div class="collab-date" data-it="Luglio 2025" data-en="July 2025">Luglio 2025</div><a href="https://www.instagram.com/reels/DMGCVi4MLzW/" target="_blank" class="collab-link" data-it='Guarda il Contenuto <i class="fa-solid fa-arrow-up-right-from-square"></i>' data-en='Watch Content <i class="fa-solid fa-arrow-up-right-from-square"></i>'>Guarda il Contenuto <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
-            <div class="collab-card"><h4 class="collab-brand">Lime (e-bike)</h4><div class="collab-date" data-it="Maggio 2025" data-en="May 2025">Maggio 2025</div><a href="https://www.instagram.com/reel/DJcFHb6thNU/?igsh=bThrc3ozMHVvM3Jy" target="_blank" class="collab-link" data-it='Guarda il Contenuto <i class="fa-solid fa-arrow-up-right-from-square"></i>' data-en='Watch Content <i class="fa-solid fa-arrow-up-right-from-square"></i>'>Guarda il Contenuto <i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+            <div class="collab-card"><h4 class="collab-brand">Lime (e-bike)</h4><div class="collab-date" data-it="Maggio 2025" data-en="May 2025">Maggio 2025</div><a href="https://www.instagram.com/reel/DJcFHb6thNU/?igsh=bThrc3ozMHVvM3Jy" target="_blank" class="collab-link" data-it='Guarda il Contenuto <i class="fa-solid fa-arrow-up-right-from-square"></i>' data-en='Watch Content <i class="fa-solid fa-arrow-up-right-from-square"></i>'>Guarda il Contenuto <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
             <div class="collab-card"><h4 class="collab-brand">24 Bottles</h4><div class="collab-date" data-it="Aprile 2025" data-en="April 2025">Aprile 2025</div></div>
             <div class="collab-card"><h4 class="collab-brand">Centro Commerciale "Le Gru"</h4><div class="collab-date" data-it="Febbraio - Dicembre 2025" data-en="Feb - Dec 2025">Febbraio - Dicembre 2025</div><a href="https://www.instagram.com/reel/DPqOhWbAKtf/?igsh=MjZmMnk1bmIxMzUy" target="_blank" class="collab-link" data-it='Guarda il Contenuto <i class="fa-solid fa-arrow-up-right-from-square"></i>' data-en='Watch Content <i class="fa-solid fa-arrow-up-right-from-square"></i>'>Guarda il Contenuto <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
         </div>
@@ -1087,17 +1087,17 @@
             document.getElementById('btn-' + period).classList.add('active');
 
             if (period === '30') {
-                document.getElementById('ig-reach').innerText = '1.12M';
-                document.getElementById('ig-views').innerText = '2.69M';
-                document.getElementById('ig-nonfollowers').innerText = '61.5%';
                 document.getElementById('ig-30-block').style.display = 'block';
                 document.getElementById('ig-90-block').style.display = 'none';
+                document.getElementById('reach-reels').innerText = '1.85M';
+                document.getElementById('reach-stories').innerText = '783K';
+                document.getElementById('reach-posts').innerText = '59K';
             } else {
-                document.getElementById('ig-reach').innerText = '1.94M';
-                document.getElementById('ig-views').innerText = '6.74M';
-                document.getElementById('ig-nonfollowers').innerText = '50.9%';
                 document.getElementById('ig-30-block').style.display = 'none';
                 document.getElementById('ig-90-block').style.display = 'block';
+                document.getElementById('reach-reels').innerText = '4.4M';
+                document.getElementById('reach-stories').innerText = '1.8M';
+                document.getElementById('reach-posts').innerText = '780K';
             }
         }
 
